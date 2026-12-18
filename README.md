@@ -129,6 +129,7 @@ LLMOps is the practice of operationalizing LLMs — from prompt management and e
 
 - [Portkey AI Gateway](https://github.com/Portkey-AI/gateway) - Route requests to cheapest available model.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Unified interface for 100+ LLMs with cost tracking.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway with key-pool failover, rate limits, and prepaid usage billing.
 - [OpenRouter](https://openrouter.ai/) - Unified API with automatic model fallbacks and pricing.
 - [Semantic Cache](https://github.com/zilliztech/GPTCache) - Cache LLM responses to reduce API calls.
 - [LLMLingua](https://github.com/microsoft/LLMLingua) - Compress prompts to reduce token usage.
