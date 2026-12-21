@@ -34,6 +34,7 @@ LLMOps is the practice of operationalizing LLMs — from prompt management and e
 - [Fireworks AI](https://fireworks.ai/) - Fast inference for open-source models.
 - [Replicate](https://replicate.com/) - Run open-source models via API.
 - [Anyscale](https://www.anyscale.com/) - Scalable Ray-based LLM serving.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Orchestration Frameworks
 
